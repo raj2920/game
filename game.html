@@ -1,0 +1,474 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" width="540" height="960">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a6ed1"/>
+      <stop offset="45%" stop-color="#1e90ff"/>
+      <stop offset="80%" stop-color="#6db3f2"/>
+      <stop offset="100%" stop-color="#c5e4ff"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7b8794"/>
+      <stop offset="40%" stop-color="#4b5563"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff3b3b"/>
+      <stop offset="25%" stop-color="#e60000"/>
+      <stop offset="60%" stop-color="#b80000"/>
+      <stop offset="100%" stop-color="#4a0000"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a6a9a"/>
+      <stop offset="50%" stop-color="#1a2a4a"/>
+      <stop offset="100%" stop-color="#0a1424"/>
+    </linearGradient>
+    <linearGradient id="bldg1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b95a6"/>
+      <stop offset="100%" stop-color="#3d4452"/>
+    </linearGradient>
+    <linearGradient id="bldg2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b7280"/>
+      <stop offset="100%" stop-color="#2a3140"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbe6" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#fff5c0" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#fff5c0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="speedoFace" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="60%" stop-color="#0f2744"/>
+      <stop offset="100%" stop-color="#07182e"/>
+    </radialGradient>
+    <linearGradient id="metalRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#4b5563"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="redRing" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8888" stop-opacity="0.4"/>
+      <stop offset="60%" stop-color="#ff0000" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#aa0000"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- ===== SKY ===== -->
+  <rect width="540" height="440" fill="url(#sky)"/>
+
+  <!-- Sun -->
+  <circle cx="420" cy="120" r="110" fill="url(#sunGlow)"/>
+  <circle cx="420" cy="120" r="26" fill="#fffbe6"/>
+
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="110" cy="100" rx="46" ry="18"/>
+    <ellipse cx="150" cy="92" rx="34" ry="16"/>
+    <ellipse cx="76" cy="94" rx="30" ry="14"/>
+    <ellipse cx="300" cy="60" rx="40" ry="15"/>
+    <ellipse cx="338" cy="54" rx="28" ry="12"/>
+  </g>
+  <g fill="#a9c4e0" opacity="0.35">
+    <ellipse cx="110" cy="116" rx="70" ry="10"/>
+    <ellipse cx="300" cy="74" rx="58" ry="8"/>
+  </g>
+
+  <!-- Distant skyline -->
+  <g fill="#2c3e50">
+    <rect x="0" y="400" width="30" height="40"/>
+    <rect x="36" y="385" width="22" height="55"/>
+    <rect x="66" y="395" width="28" height="45"/>
+    <rect x="100" y="378" width="18" height="62"/>
+    <rect x="130" y="392" width="34" height="48"/>
+    <rect x="172" y="400" width="20" height="40"/>
+    <rect x="200" y="388" width="26" height="52"/>
+    <rect x="234" y="396" width="18" height="44"/>
+    <rect x="260" y="380" width="24" height="60"/>
+    <rect x="292" y="395" width="30" height="45"/>
+    <rect x="330" y="400" width="22" height="40"/>
+    <rect x="360" y="386" width="26" height="54"/>
+    <rect x="394" y="394" width="20" height="46"/>
+    <rect x="420" y="378" width="28" height="62"/>
+    <rect x="456" y="398" width="24" height="42"/>
+    <rect x="488" y="390" width="30" height="50"/>
+    <rect x="520" y="402" width="20" height="38"/>
+  </g>
+
+  <!-- Haze at horizon -->
+  <rect x="0" y="410" width="540" height="40" fill="#b8dcff" opacity="0.5"/>
+
+  <!-- ===== GROUND ===== -->
+  <rect x="0" y="440" width="540" height="520" fill="#6b7280"/>
+
+  <!-- ===== LEFT BUILDINGS ===== -->
+  <g>
+    <!-- big tower -->
+    <rect x="-10" y="150" width="90" height="330" fill="url(#bldg1)"/>
+    <rect x="80" y="160" width="24" height="320" fill="#2a3140"/>
+    <g fill="#cfe4ff" opacity="0.85">
+      <rect x="8" y="170" width="10" height="12"/><rect x="26" y="170" width="10" height="12"/>
+      <rect x="44" y="170" width="10" height="12"/><rect x="62" y="170" width="10" height="12"/>
+      <rect x="8" y="196" width="10" height="12"/><rect x="26" y="196" width="10" height="12"/>
+      <rect x="44" y="196" width="10" height="12"/><rect x="62" y="196" width="10" height="12"/>
+      <rect x="8" y="222" width="10" height="12"/><rect x="26" y="222" width="10" height="12"/>
+      <rect x="44" y="222" width="10" height="12"/><rect x="62" y="222" width="10" height="12"/>
+      <rect x="8" y="248" width="10" height="12"/><rect x="26" y="248" width="10" height="12"/>
+      <rect x="44" y="248" width="10" height="12"/><rect x="62" y="248" width="10" height="12"/>
+      <rect x="8" y="274" width="10" height="12"/><rect x="26" y="274" width="10" height="12"/>
+      <rect x="44" y="274" width="10" height="12"/><rect x="62" y="274" width="10" height="12"/>
+      <rect x="8" y="300" width="10" height="12"/><rect x="26" y="300" width="10" height="12"/>
+      <rect x="44" y="300" width="10" height="12"/><rect x="62" y="300" width="10" height="12"/>
+      <rect x="8" y="326" width="10" height="12"/><rect x="26" y="326" width="10" height="12"/>
+      <rect x="44" y="326" width="10" height="12"/><rect x="62" y="326" width="10" height="12"/>
+      <rect x="8" y="352" width="10" height="12"/><rect x="26" y="352" width="10" height="12"/>
+      <rect x="44" y="352" width="10" height="12"/><rect x="62" y="352" width="10" height="12"/>
+      <rect x="8" y="378" width="10" height="12"/><rect x="26" y="378" width="10" height="12"/>
+      <rect x="44" y="378" width="10" height="12"/><rect x="62" y="378" width="10" height="12"/>
+    </g>
+    <!-- mid building -->
+    <rect x="112" y="250" width="70" height="230" fill="#5a6270"/>
+    <rect x="182" y="258" width="20" height="222" fill="#2a3140"/>
+    <g fill="#9fc2ea" opacity="0.7">
+      <rect x="120" y="262" width="8" height="10"/><rect x="134" y="262" width="8" height="10"/>
+      <rect x="148" y="262" width="8" height="10"/><rect x="162" y="262" width="8" height="10"/>
+      <rect x="120" y="284" width="8" height="10"/><rect x="134" y="284" width="8" height="10"/>
+      <rect x="148" y="284" width="8" height="10"/><rect x="162" y="284" width="8" height="10"/>
+      <rect x="120" y="306" width="8" height="10"/><rect x="134" y="306" width="8" height="10"/>
+      <rect x="148" y="306" width="8" height="10"/><rect x="162" y="306" width="8" height="10"/>
+      <rect x="120" y="328" width="8" height="10"/><rect x="134" y="328" width="8" height="10"/>
+      <rect x="148" y="328" width="8" height="10"/><rect x="162" y="328" width="8" height="10"/>
+      <rect x="120" y="350" width="8" height="10"/><rect x="134" y="350" width="8" height="10"/>
+      <rect x="148" y="350" width="8" height="10"/><rect x="162" y="350" width="8" height="10"/>
+    </g>
+    <!-- low building -->
+    <rect x="204" y="330" width="60" height="150" fill="#4a5568"/>
+    <rect x="264" y="338" width="16" height="142" fill="#222a36"/>
+  </g>
+
+  <!-- ===== RIGHT BUILDINGS ===== -->
+  <g>
+    <!-- tall modern white/blue tower -->
+    <rect x="360" y="120" width="110" height="360" fill="#aebccc"/>
+    <rect x="470" y="130" width="26" height="350" fill="#4b5563"/>
+    <g fill="#2a3a5a" opacity="0.8">
+      <rect x="372" y="140" width="14" height="20"/><rect x="394" y="140" width="14" height="20"/>
+      <rect x="416" y="140" width="14" height="20"/><rect x="438" y="140" width="14" height="20"/>
+      <rect x="372" y="176" width="14" height="20"/><rect x="394" y="176" width="14" height="20"/>
+      <rect x="416" y="176" width="14" height="20"/><rect x="438" y="176" width="14" height="20"/>
+      <rect x="372" y="212" width="14" height="20"/><rect x="394" y="212" width="14" height="20"/>
+      <rect x="416" y="212" width="14" height="20"/><rect x="438" y="212" width="14" height="20"/>
+      <rect x="372" y="248" width="14" height="20"/><rect x="394" y="248" width="14" height="20"/>
+      <rect x="416" y="248" width="14" height="20"/><rect x="438" y="248" width="14" height="20"/>
+      <rect x="372" y="284" width="14" height="20"/><rect x="394" y="284" width="14" height="20"/>
+      <rect x="416" y="284" width="14" height="20"/><rect x="438" y="284" width="14" height="20"/>
+      <rect x="372" y="320" width="14" height="20"/><rect x="394" y="320" width="14" height="20"/>
+      <rect x="416" y="320" width="14" height="20"/><rect x="438" y="320" width="14" height="20"/>
+      <rect x="372" y="356" width="14" height="20"/><rect x="394" y="356" width="14" height="20"/>
+      <rect x="416" y="356" width="14" height="20"/><rect x="438" y="356" width="14" height="20"/>
+      <rect x="372" y="392" width="14" height="20"/><rect x="394" y="392" width="14" height="20"/>
+      <rect x="416" y="392" width="14" height="20"/><rect x="438" y="392" width="14" height="20"/>
+    </g>
+    <!-- small right building -->
+    <rect x="500" y="270" width="50" height="210" fill="#6b7280"/>
+  </g>
+
+  <!-- ===== PALM TREES ===== -->
+  <g>
+    <!-- left palm -->
+    <path d="M96 480 Q94 420 100 360" stroke="#6b4f2c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g stroke="#2d6a2d" stroke-width="5" fill="none" stroke-linecap="round">
+      <path d="M100 360 Q70 340 50 352"/>
+      <path d="M100 360 Q78 320 62 310"/>
+      <path d="M100 360 Q95 320 100 300"/>
+      <path d="M100 360 Q122 320 138 310"/>
+      <path d="M100 360 Q130 340 150 352"/>
+    </g>
+    <!-- right palm -->
+    <path d="M470 470 Q468 410 474 350" stroke="#6b4f2c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g stroke="#2d6a2d" stroke-width="5" fill="none" stroke-linecap="round">
+      <path d="M474 350 Q444 330 424 342"/>
+      <path d="M474 350 Q452 310 436 300"/>
+      <path d="M474 350 Q469 310 474 290"/>
+      <path d="M474 350 Q496 310 512 300"/>
+      <path d="M474 350 Q504 330 524 342"/>
+    </g>
+  </g>
+
+  <!-- ===== ROAD ===== -->
+  <polygon points="190,440 350,440 540,960 0,960" fill="url(#road)"/>
+  <!-- road sheen -->
+  <polygon points="190,440 350,440 540,960 0,960" fill="#fffbe0" opacity="0.06"/>
+  <!-- lane dashes -->
+  <g stroke="#ffffff" stroke-linecap="round" opacity="0.85">
+    <line x1="270" y1="450" x2="270" y2="462" stroke-width="3"/>
+    <line x1="268" y1="490" x2="268" y2="508" stroke-width="4"/>
+    <line x1="266" y1="545" x2="266" y2="570" stroke-width="5"/>
+    <line x1="263" y1="615" x2="263" y2="648" stroke-width="7"/>
+    <line x1="259" y1="700" x2="259" y2="742" stroke-width="9"/>
+    <line x1="255" y1="800" x2="255" y2="850" stroke-width="11"/>
+
+    <line x1="205" y1="452" x2="180" y2="470" stroke-width="2" opacity="0.5"/>
+    <line x1="200" y1="500" x2="168" y2="525" stroke-width="3" opacity="0.5"/>
+    <line x1="192" y1="560" x2="150" y2="595" stroke-width="4" opacity="0.5"/>
+    <line x1="182" y1="635" x2="126" y2="680" stroke-width="5" opacity="0.5"/>
+    <line x1="168" y1="725" x2="98" y2="780" stroke-width="6" opacity="0.5"/>
+
+    <line x1="335" y1="452" x2="360" y2="470" stroke-width="2" opacity="0.5"/>
+    <line x1="340" y1="500" x2="372" y2="525" stroke-width="3" opacity="0.5"/>
+    <line x1="348" y1="560" x2="390" y2="595" stroke-width="4" opacity="0.5"/>
+    <line x1="358" y1="635" x2="414" y2="680" stroke-width="5" opacity="0.5"/>
+    <line x1="372" y1="725" x2="442" y2="780" stroke-width="6" opacity="0.5"/>
+  </g>
+  <!-- center yellow line -->
+  <line x1="270" y1="440" x2="270" y2="960" stroke="#fbbf24" stroke-width="2.5" opacity="0.85"/>
+  <!-- left green curb -->
+  <line x1="190" y1="440" x2="0" y2="960" stroke="#10b981" stroke-width="5" opacity="0.85"/>
+  <!-- right red curb -->
+  <line x1="350" y1="440" x2="540" y2="960" stroke="#ef4444" stroke-width="5" opacity="0.85"/>
+
+  <!-- ===== TRAFFIC CARS ===== -->
+  <!-- far dark car (center-left) -->
+  <g>
+    <rect x="228" y="475" width="34" height="20" rx="4" fill="#1f2937"/>
+    <rect x="232" y="479" width="26" height="7" rx="2" fill="#3b4a5e"/>
+    <rect x="233" y="490" width="6" height="3" rx="1.5" fill="#ff3b1a" filter="url(#glow)"/>
+    <rect x="251" y="490" width="6" height="3" rx="1.5" fill="#ff3b1a" filter="url(#glow)"/>
+  </g>
+  <!-- left SUV (greenish) -->
+  <g>
+    <rect x="118" y="500" width="80" height="44" rx="7" fill="#2f3a33"/>
+    <rect x="126" y="506" width="64" height="18" rx="4" fill="#16241c"/>
+    <rect x="124" y="526" width="16" height="8" rx="2" fill="#ff3b1a" filter="url(#glow)"/>
+    <rect x="176" y="526" width="16" height="8" rx="2" fill="#ff3b1a" filter="url(#glow)"/>
+    <rect x="116" y="530" width="84" height="12" rx="4" fill="#111"/>
+    <ellipse cx="120" cy="540" rx="10" ry="8" fill="#0a0a0a"/>
+    <ellipse cx="196" cy="540" rx="10" ry="8" fill="#0a0a0a"/>
+  </g>
+  <!-- right white van (cyan) -->
+  <g>
+    <rect x="432" y="470" width="86" height="90" rx="8" fill="#dff4f8"/>
+    <rect x="440" y="480" width="70" height="34" rx="4" fill="#38bdf8"/>
+    <rect x="440" y="522" width="70" height="30" rx="4" fill="#7dd3fc" opacity="0.6"/>
+    <rect x="438" y="548" width="16" height="9" rx="2" fill="#ff3b1a" filter="url(#glow)"/>
+    <rect x="494" y="548" width="16" height="9" rx="2" fill="#ff3b1a" filter="url(#glow)"/>
+    <rect x="430" y="552" width="90" height="12" rx="4" fill="#222"/>
+  </g>
+
+  <!-- ===== PLAYER SUPERCAR ===== -->
+  <g>
+    <!-- ground shadow -->
+    <ellipse cx="270" cy="884" rx="182" ry="26" fill="#000" opacity="0.65" filter="url(#bigGlow)"/>
+
+    <!-- rear diffuser -->
+    <path d="M110 880 L128 850 L412 850 L430 880 Z" fill="#0a0a0a"/>
+    <g stroke="#ffffff" opacity="0.15" stroke-width="1.5">
+      <line x1="150" y1="856" x2="146" y2="880"/>
+      <line x1="186" y1="856" x2="184" y2="880"/>
+      <line x1="222" y1="856" x2="222" y2="880"/>
+      <line x1="258" y1="856" x2="260" y2="880"/>
+      <line x1="294" y1="856" x2="296" y2="880"/>
+      <line x1="330" y1="856" x2="332" y2="880"/>
+      <line x1="366" y1="856" x2="370" y2="880"/>
+    </g>
+
+    <!-- wheels -->
+    <ellipse cx="106" cy="852" rx="34" ry="52" fill="#080808"/>
+    <ellipse cx="106" cy="852" rx="16" ry="28" fill="#2a2a2a"/>
+    <ellipse cx="434" cy="852" rx="34" ry="52" fill="#080808"/>
+    <ellipse cx="434" cy="852" rx="16" ry="28" fill="#2a2a2a"/>
+
+    <!-- main red body -->
+    <path d="M104 850
+             C 96 790, 100 730, 128 690
+             C 160 640, 196 600, 270 588
+             C 344 600, 380 640, 412 690
+             C 440 730, 444 790, 436 850 Z"
+          fill="url(#carBody)"/>
+
+    <!-- roof / blue cabin -->
+    <path d="M180 690
+             C 200 630, 236 598, 270 592
+             C 304 598, 340 630, 360 690
+             C 330 664, 300 652, 270 650
+             C 240 652, 210 664, 180 690 Z"
+          fill="url(#glass)"/>
+    <path d="M192 676 C 214 626, 242 604, 270 598 C 298 604, 326 626, 348 676"
+          fill="none" stroke="#8fc4ff" stroke-width="2.5" opacity="0.55"/>
+
+    <!-- engine cover -->
+    <path d="M196 760 L344 760 L356 806 L184 806 Z" fill="#0d0d10"/>
+    <g stroke="#7fb4e0" opacity="0.45" stroke-width="1.6">
+      <line x1="208" y1="774" x2="332" y2="774"/>
+      <line x1="204" y1="786" x2="336" y2="786"/>
+      <line x1="200" y1="798" x2="340" y2="798"/>
+    </g>
+
+    <!-- rear spoiler -->
+    <rect x="88" y="700" width="364" height="14" rx="5" fill="#111"/>
+    <rect x="90" y="698" width="360" height="4" rx="2" fill="#ffffff" opacity="0.18"/>
+    <rect x="196" y="714" width="18" height="44" fill="#1a1a1a"/>
+    <rect x="326" y="714" width="18" height="44" fill="#1a1a1a"/>
+
+    <!-- side mirrors -->
+    <ellipse cx="140" cy="712" rx="16" ry="11" fill="#b80000"/>
+    <ellipse cx="400" cy="712" rx="16" ry="11" fill="#b80000"/>
+
+    <!-- round red tail lights -->
+    <g filter="url(#bigGlow)">
+      <circle cx="168" cy="772" r="30" fill="none" stroke="#ff0000" stroke-width="9"/>
+      <circle cx="372" cy="772" r="30" fill="none" stroke="#ff0000" stroke-width="9"/>
+    </g>
+    <circle cx="168" cy="772" r="30" fill="none" stroke="#ff7777" stroke-width="4"/>
+    <circle cx="372" cy="772" r="30" fill="none" stroke="#ff7777" stroke-width="4"/>
+    <circle cx="168" cy="772" r="17" fill="none" stroke="#ffaaaa" stroke-width="2.5"/>
+    <circle cx="372" cy="772" r="17" fill="none" stroke="#ffaaaa" stroke-width="2.5"/>
+
+    <!-- license plate -->
+    <rect x="222" y="786" width="96" height="30" rx="3" fill="#111"/>
+    <text x="270" y="808" text-anchor="middle" fill="#ffcc00"
+          font-family="Arial Black, Arial, sans-serif" font-size="19" font-weight="900"
+          letter-spacing="1">ZENDIOS</text>
+
+    <!-- bumper vent -->
+    <rect x="196" y="826" width="148" height="20" rx="3" fill="#0a0a0a"/>
+    <g stroke="#333" stroke-width="1.4">
+      <line x1="204" y1="832" x2="336" y2="832"/>
+      <line x1="204" y1="838" x2="336" y2="838"/>
+      <line x1="204" y1="844" x2="336" y2="844"/>
+    </g>
+
+    <!-- exhausts -->
+    <circle cx="222" cy="868" r="11" fill="#555"/>
+    <circle cx="222" cy="868" r="6" fill="#111"/>
+    <circle cx="318" cy="868" r="11" fill="#555"/>
+    <circle cx="318" cy="868" r="6" fill="#111"/>
+  </g>
+
+  <!-- ===== TOP HUD ===== -->
+  <!-- pause -->
+  <circle cx="36" cy="42" r="20" fill="#111827" opacity="0.8" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+  <rect x="29" y="34" width="5" height="16" fill="#fff"/>
+  <rect x="38" y="34" width="5" height="16" fill="#fff"/>
+
+  <!-- target pill -->
+  <rect x="70" y="22" width="118" height="38" rx="9" fill="#f1f5f9" opacity="0.95"/>
+  <text x="86" y="48" font-size="18">🚗</text>
+  <text x="112" y="49" fill="#111827" font-family="Arial, sans-serif" font-size="19" font-weight="800">8/10</text>
+
+  <!-- timer pill -->
+  <rect x="198" y="22" width="160" height="38" rx="9" fill="#f1f5f9" opacity="0.95"/>
+  <text x="212" y="48" font-size="17">⏱</text>
+  <text x="236" y="48" fill="#111827" font-family="Arial, sans-serif" font-size="18" font-weight="800">09:25:33</text>
+
+  <!-- ===== SPEEDOMETER ===== -->
+  <g transform="translate(432,88)">
+    <circle r="66" fill="#0a0e14"/>
+    <circle r="62" fill="none" stroke="url(#metalRing)" stroke-width="9"/>
+    <circle r="56" fill="url(#speedoFace)"/>
+    <circle r="56" fill="none" stroke="#64b4ff" stroke-opacity="0.3" stroke-width="2"/>
+
+    <!-- ticks -->
+    <g stroke="#e2e8f0" stroke-width="2">
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(-135)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(-108)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(-81)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(-54)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(-27)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(0)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(27)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(54)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(81)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(108)"/>
+      <line x1="0" y1="-48" x2="0" y2="-40" transform="rotate(135)"/>
+    </g>
+
+    <!-- red zone -->
+    <path d="M 0 -46 A 46 46 0 0 1 33 -33" fill="none" stroke="#ef4444" stroke-width="5" transform="rotate(100)"/>
+
+    <!-- numbers -->
+    <g fill="#fff" font-family="Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">
+      <text transform="rotate(-135) translate(0,-36) rotate(135)">0</text>
+      <text transform="rotate(-108) translate(0,-36) rotate(108)">40</text>
+      <text transform="rotate(-81) translate(0,-36) rotate(81)">80</text>
+      <text transform="rotate(-54) translate(0,-36) rotate(54)">120</text>
+      <text transform="rotate(-27) translate(0,-36) rotate(27)">160</text>
+      <text transform="rotate(0) translate(0,-36)">180</text>
+      <text transform="rotate(27) translate(0,-36) rotate(-27)">200</text>
+    </g>
+
+    <!-- needle pointing at ~80 km/h -->
+    <g transform="rotate(20)">
+      <polygon points="-4,0 40,0 0,-4 0,4" fill="#ff3b3b" filter="url(#glow)"/>
+    </g>
+    <circle r="9" fill="#374151" stroke="#9ca3af" stroke-width="2"/>
+
+    <!-- digital speed -->
+    <text y="28" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="26" font-weight="900">80</text>
+    <text y="43" text-anchor="middle" fill="#93c5fd" font-family="Arial, sans-serif" font-size="9" font-weight="700">km/h</text>
+  </g>
+
+  <!-- ===== LEFT CONTROLS ===== -->
+  <g>
+    <circle cx="40" cy="470" r="26" fill="#1a202c" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+    <text x="40" y="478" text-anchor="middle" font-size="22">📷</text>
+    <circle cx="40" cy="536" r="26" fill="#1a202c" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+    <text x="40" y="545" text-anchor="middle" font-size="24" fill="#fff">↺</text>
+  </g>
+
+  <!-- ===== RIGHT CONTROLS ===== -->
+  <g>
+    <circle cx="500" cy="470" r="26" fill="#1a202c" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+    <text x="500" y="478" text-anchor="middle" font-size="22">📢</text>
+    <circle cx="500" cy="538" r="28" fill="#0e7490" stroke="#67e8f9" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="500" y="543" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="11" font-weight="900">NITRO</text>
+  </g>
+
+  <!-- ===== STEERING WHEEL ===== -->
+  <g transform="translate(84,850)">
+    <circle r="62" fill="#111" stroke="#333" stroke-width="3"/>
+    <circle r="56" fill="none" stroke="#e11d1d" stroke-width="4" stroke-dasharray="66 30" stroke-linecap="round" transform="rotate(45)"/>
+    <circle r="22" fill="#1a1a1a" stroke="#444" stroke-width="3"/>
+    <circle r="10" fill="#e11d1d" stroke="#ff8888" stroke-width="1.5"/>
+    <rect x="-3" y="-56" width="6" height="28" rx="3" fill="#222"/>
+    <rect x="-56" y="-3" width="28" height="6" rx="3" fill="#222"/>
+    <rect x="28" y="-3" width="28" height="6" rx="3" fill="#222"/>
+  </g>
+
+  <!-- ===== PEDALS + GEAR ===== -->
+  <g>
+    <!-- gear -->
+    <rect x="356" y="866" width="9" height="52" rx="4" fill="#9ca3af"/>
+    <circle cx="360" cy="864" r="17" fill="#1f2937" stroke="#9ca3af" stroke-width="2.5"/>
+    <text x="360" y="870" text-anchor="middle" fill="#e5e7eb" font-family="Arial, sans-serif" font-size="13" font-weight="900">H</text>
+
+    <!-- brake -->
+    <rect x="396" y="838" width="52" height="92" rx="10" fill="#9ca3af" stroke="#e5e7eb" stroke-width="2"/>
+    <rect x="396" y="838" width="52" height="92" rx="10" fill="#000" opacity="0.35"/>
+    <g fill="#000" opacity="0.25">
+      <rect x="408" y="856" width="28" height="3" rx="1.5"/>
+      <rect x="408" y="866" width="28" height="3" rx="1.5"/>
+      <rect x="408" y="876" width="28" height="3" rx="1.5"/>
+      <rect x="408" y="886" width="28" height="3" rx="1.5"/>
+    </g>
+    <text x="422" y="920" text-anchor="middle" fill="#111" font-family="Arial, sans-serif" font-size="10" font-weight="900">BRAKE</text>
+
+    <!-- gas -->
+    <rect x="458" y="822" width="64" height="108" rx="12" fill="#cbd5e1" stroke="#f8fafc" stroke-width="2"/>
+    <rect x="458" y="822" width="64" height="108" rx="12" fill="url(#metalRing)" opacity="0.25"/>
+    <g fill="#000" opacity="0.22">
+      <rect x="474" y="842" width="32" height="3.5" rx="1.5"/>
+      <rect x="474" y="854" width="32" height="3.5" rx="1.5"/>
+      <rect x="474" y="866" width="32" height="3.5" rx="1.5"/>
+      <rect x="474" y="878" width="32" height="3.5" rx="1.5"/>
+      <rect x="474" y="890" width="32" height="3.5" rx="1.5"/>
+    </g>
+    <text x="490" y="920" text-anchor="middle" fill="#111" font-family="Arial, sans-serif" font-size="11" font-weight="900">GAS</text>
+  </g>
+</svg>
